@@ -1,3 +1,7 @@
+Maria Gabriela 10409037
+Giulia Araki 10408954
+Raphaela Polonis 10408843
+
 Segue Codigo 
 
 #include <stdio.h>
